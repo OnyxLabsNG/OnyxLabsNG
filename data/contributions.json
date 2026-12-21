@@ -4,10 +4,10 @@
     "OnyxLabsNG",
     "Stucaluc"
   ],
-  "generated_at": "2026-12-20T12:25:40Z",
+  "generated_at": "2026-12-21T15:31:20Z",
   "range": {
     "start": "2025-12-21",
-    "end": "2026-12-20"
+    "end": "2026-12-21"
   },
   "total_contributions": 64,
   "active_days": 19,
@@ -1539,6 +1539,10 @@
     },
     {
       "date": "2026-12-20",
+      "count": 0
+    },
+    {
+      "date": "2026-12-21",
       "count": 0
     }
   ]
